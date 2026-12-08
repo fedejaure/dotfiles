@@ -22,3 +22,14 @@ updates:
       - "python"
     open-pull-requests-limit: 99
     target-branch: "main"
+  - package-ecosystem: pre-commit
+    directory: "/"
+    schedule:
+      interval: "monthly"
+      time: "08:00"
+      timezone: "Europe/Amsterdam"
+    labels:
+      - "dependencies"
+      - "pre-commit"
+    open-pull-requests-limit: 99
+    target-branch: "main"
